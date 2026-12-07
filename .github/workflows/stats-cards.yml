@@ -1,0 +1,79 @@
+name: Update stats cards
+
+on:
+  schedule:
+    - cron: "0 4 * * 1" # every Monday at 04:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats-cards
+  cancel-in-progress: true
+
+env:
+  # Exact version of the card renderer, so the Action never pulls a newer one from npm on its own.
+  CORE_VERSION: "2.3.1"
+  STATS_COMMON: "username=ramazankus&include_all_commits=true&show=contributions&show_icons=true&hide_border=true&rank_icon=percentile"
+  LANGS_COMMON: "username=ramazankus&layout=compact&langs_count=6&hide_border=true"
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      # STATS_TOKEN: fine-grained personal access token, read-only (Contents + Metadata).
+      # It is only passed to the card generation steps, never to the commit step.
+      - name: Stats card (light)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: ${{ env.STATS_COMMON }}&bg_color=faf8f3&title_color=c8102e&text_color=141414&icon_color=c8102e
+          path: assets/stats-light.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          core_version: ${{ env.CORE_VERSION }}
+          fail_on_error: true
+
+      - name: Stats card (dark)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: ${{ env.STATS_COMMON }}&bg_color=161513&title_color=ff5a6a&text_color=f1efea&icon_color=ff5a6a
+          path: assets/stats-dark.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          core_version: ${{ env.CORE_VERSION }}
+          fail_on_error: true
+
+      - name: Top languages card (light)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: ${{ env.LANGS_COMMON }}&bg_color=faf8f3&title_color=c8102e&text_color=141414
+          path: assets/top-langs-light.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          core_version: ${{ env.CORE_VERSION }}
+          fail_on_error: true
+
+      - name: Top languages card (dark)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: ${{ env.LANGS_COMMON }}&bg_color=161513&title_color=ff5a6a&text_color=f1efea
+          path: assets/top-langs-dark.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          core_version: ${{ env.CORE_VERSION }}
+          fail_on_error: true
+
+      - name: Commit updated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-*.svg assets/top-langs-*.svg
+          if git diff --cached --quiet; then
+            echo "Cards unchanged."
+          else
+            git commit -m "chore: update stats cards"
+            git push
+          fi
