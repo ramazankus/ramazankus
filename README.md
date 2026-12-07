@@ -39,12 +39,12 @@ Every skill below is backed by a project or a job on [ramazankus.dev/en/skills](
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ramazankus&count_private=true&show_icons=true&hide_border=true&bg_color=161513&title_color=ff5a6a&text_color=f1efea&icon_color=ff5a6a&rank_icon=percentile">
-    <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ramazankus&count_private=true&show_icons=true&hide_border=true&bg_color=faf8f3&title_color=c8102e&text_color=141414&icon_color=c8102e&rank_icon=percentile">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=ramazankus&count_private=true&show_icons=true&hide_border=true&bg_color=161513&title_color=ff5a6a&text_color=f1efea&icon_color=ff5a6a&rank_icon=percentile">
+    <img height="170" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=ramazankus&count_private=true&show_icons=true&hide_border=true&bg_color=faf8f3&title_color=c8102e&text_color=141414&icon_color=c8102e&rank_icon=percentile">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ramazankus&layout=compact&langs_count=6&hide_border=true&bg_color=161513&title_color=ff5a6a&text_color=f1efea">
-    <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramazankus&layout=compact&langs_count=6&hide_border=true&bg_color=faf8f3&title_color=c8102e&text_color=141414">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=ramazankus&layout=compact&langs_count=6&hide_border=true&bg_color=161513&title_color=ff5a6a&text_color=f1efea">
+    <img height="170" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ramazankus&layout=compact&langs_count=6&hide_border=true&bg_color=faf8f3&title_color=c8102e&text_color=141414">
   </picture>
 </p>
 
