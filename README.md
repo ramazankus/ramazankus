@@ -50,9 +50,7 @@ Every skill below is backed by a project or a job on [ramazankus.dev/en/skills](
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ramazankus&hide_border=true&background=161513&ring=ff5a6a&fire=ff5a6a&currStreakNum=f1efea&sideNums=f1efea&currStreakLabel=ff5a6a&sideLabels=aaa69d&dates=aaa69d&stroke=36342f">
-    <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=ramazankus&hide_border=true&background=faf8f3&ring=c8102e&fire=c8102e&currStreakNum=141414&sideNums=141414&currStreakLabel=c8102e&sideLabels=57554f&dates=57554f&stroke=dcd9d2">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ramazankus&timezone=Europe/Paris&hide_border=true&background=161513&ring=ff5a6a&fire=ff5a6a&currStreakNum=f1efea&sideNums=f1efea&currStreakLabel=ff5a6a&sideLabels=aaa69d&dates=aaa69d&stroke=36342f">
+    <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=ramazankus&timezone=Europe/Paris&hide_border=true&background=faf8f3&ring=c8102e&fire=c8102e&currStreakNum=141414&sideNums=141414&currStreakLabel=c8102e&sideLabels=57554f&dates=57554f&stroke=dcd9d2">
   </picture>
 </p>
-
-<p align="center"><sub>Most of my work happens in private client repositories, so these numbers show only part of it.</sub></p>

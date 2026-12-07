@@ -15,7 +15,7 @@ concurrency:
 env:
   # Exact version of the card renderer, so the Action never pulls a newer one from npm on its own.
   CORE_VERSION: "2.3.1"
-  STATS_COMMON: "username=ramazankus&include_all_commits=true&show=contributions&show_icons=true&hide_border=true&rank_icon=percentile"
+  STATS_COMMON: "username=ramazankus&include_all_commits=true&show_icons=true&hide_border=true&rank_icon=percentile"
   LANGS_COMMON: "username=ramazankus&layout=compact&langs_count=6&hide_border=true"
 
 jobs:
